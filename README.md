@@ -18,9 +18,9 @@ AWS / インフラまわりのエンジニアです。
 ### サーバーレス
 
 - SageMaker+APIGateway+Lambdaで作るサーバレスアプリケーション
-  - [①](https://www.cloudbuilders.jp/articles/723/)（2023.03）
-  - [②](https://www.cloudbuilders.jp/articles/727/)（2023.03）
-  - [③(完)](https://www.cloudbuilders.jp/articles/939/)（2023.09）
+  - [第1回](https://www.cloudbuilders.jp/articles/723/)（2023.03）
+  - [第2回](https://www.cloudbuilders.jp/articles/727/)（2023.03）
+  - [第3回(完)](https://www.cloudbuilders.jp/articles/939/)（2023.09）
   - [外伝 Cognito認証](https://www.cloudbuilders.jp/articles/2835/)（2024.01）
 - [サクッとChaliceでAPI作ってみた！(入門編)](https://www.cloudbuilders.jp/articles/2265/)（2023.10）
 
